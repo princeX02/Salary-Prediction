@@ -1,0 +1,7 @@
+streamlit
+joblib
+PyPDF2
+numpy
+pandas
+spacy
+scikit-learn
