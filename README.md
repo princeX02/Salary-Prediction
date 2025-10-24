@@ -78,7 +78,7 @@ The system can help:
 
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/nmit-1nt22cs116/salary-prediction.git
+   https://github.com/princeX02/Salary-Prediction.git
    cd salary-prediction
    ```
 
